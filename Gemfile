@@ -1,8 +1,8 @@
 source "https://rubygems.org"
 
 #gem 'multipart-post'
-gem "fastlane"
-gem 'travis'
+gem "fastlane", ">= 2.183.0"
+gem 'travis', '>= 1.12.0'
 gem 'net-ssh'
 gem "net-scp"
 #gem "fastlane-plugin-badge"
